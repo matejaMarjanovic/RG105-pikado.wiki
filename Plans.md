@@ -2,6 +2,8 @@
 * Create a dartboard
 * Let there be light
 * Create a dart
+* Make the dart look realistic
+* Make the dart fly to the chosen spot
 
 **TODO:**
 * Make the dart fly in projectile motion or something similar
