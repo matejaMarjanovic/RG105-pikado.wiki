@@ -12,10 +12,9 @@
 * Always fullscreen
 * Add the throw strength, so it depends on the player where the dart will hit (a random spot in a radius around the chosen spot, depending on the strength of the throw)
 * Add a score board and numbers that represent points next to the fields
-* Make the dart fly in projectile motion or something similar
+* Make the dart fly in projectile motion or something similar (something similar it is!!!)
+* The user can change the shape of the dart, it can be a classic dart or a pen
 
 **TODO:**
 * Add multiplayer and the main menu which will appear in the beggining where you will chose the number of players 
-* Add an option: if you score xyz points you can change the body of your dart, for example you can fire a pencil
 * If you hit the center some music plays, something like the theme song from Rocky
-* Add some texture to the background and the floor, so it looks more 
