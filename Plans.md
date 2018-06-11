@@ -14,7 +14,3 @@
 * Add a score board and numbers that represent points next to the fields
 * Make the dart fly in projectile motion or something similar (something similar it is!!!)
 * The user can change the shape of the dart, it can be a classic dart or a pen
-
-**TODO:**
-* Add multiplayer and the main menu which will appear in the beggining where you will chose the number of players 
-* If you hit the center some music plays, something like the theme song from Rocky
