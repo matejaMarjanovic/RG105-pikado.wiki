@@ -1,0 +1,1 @@
+The dart has been modified a bit and looks better, but the plan is to make it look even better. Dart animation is also adjusted and now the dart hits the target.
