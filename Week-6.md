@@ -1,0 +1,1 @@
+The dart is now pointed at the shooting spot and it looks more realistic. Also the color of the dart has been modified and looks better now, maybe I will modify it a bit more, maybe not, for now this is ok.
