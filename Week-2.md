@@ -1,0 +1,2 @@
+Dart animation is created, but needs a lot of fixing. Another class has been added (class Camera), other classes were also changed, for the better I hope, the next thing will probably be making the dart look more realistic for now it has a 'prototype' look.
+Just screenshots of the pick phase and shoot phase.
